@@ -1,4 +1,4 @@
-## Hi there 👋
+Сan do some things.
 
 <!--
 **Brown2Fox/Brown2Fox** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
